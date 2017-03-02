@@ -2,11 +2,11 @@
 
 **Création d'un exemple développeur**
 
-_Seed et fixture dans la base de données pour avoir un exemple de contenu utilisable pour un aperçu des fonctions de base._
+Seed et fixture dans la base de données pour avoir un exemple de contenu utilisable pour un aperçu des fonctions de base.
 
 **Création des pages statiques**
 
-_Les pages de la plateforme qui expliquent l'idée et le fonctionnement pour une meilleure compréhension de la part des utilisateurs_
+Les pages de la plateforme qui expliquent l'idée et le fonctionnement pour une meilleure compréhension de la part des utilisateurs
 
 * Page d'accueil
 * Page à propos
@@ -14,11 +14,11 @@ _Les pages de la plateforme qui expliquent l'idée et le fonctionnement pour une
 
 **Système d'authentification**
 
-_Pour l'enregistrement, connexion des utilisateurs. Peut se faire de façon standard ou via oAuth._
+Pour l'enregistrement, connexion des utilisateurs. Peut se faire de façon standard ou via oAuth.
 
 **Création des formulaires d'ajout**
 
-_Permet les opérations du CRUD pour les entités utilisées dans le cadre de l'application._
+Permet les opérations du CRUD pour les entités utilisées dans le cadre de l'application.
 
 * CRUD entité lieu (Place) 
 * CRUD entité événement (Event)
@@ -27,7 +27,7 @@ _Permet les opérations du CRUD pour les entités utilisées dans le cadre de l'
 
 **Création des templates**
 
-_Affichages graphiques optimisés sur tous les aspects pour un affichage mobile (contexte du Physical Web).
+Affichages graphiques optimisés sur tous les aspects pour un affichage mobile (contexte du Physical Web).
 
 * Template des lieux
 * Template des événements
@@ -36,7 +36,7 @@ _Affichages graphiques optimisés sur tous les aspects pour un affichage mobile 
 
 **Dashboard d'administration**
 
-_La page d'administration permettant à un utilisateur de créer du contenu pour le Physical Web_
+La page d'administration permettant à un utilisateur de créer du contenu pour le Physical Web.
 
 
 ### Objectifs secondaires
