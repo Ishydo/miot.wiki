@@ -2,7 +2,7 @@
 
 **Création d'un exemple développeur**
 
-_Seed et fixture dans la base de données pour avoir un exemple de contenu utilisable pour un aperçu des fonctions de base._
+__Seed et fixture dans la base de données pour avoir un exemple de contenu utilisable pour un aperçu des fonctions de base.__
 
 **Création des pages statiques**
 
