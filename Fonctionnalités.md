@@ -8,9 +8,9 @@ __Seed et fixture dans la base de données pour avoir un exemple de contenu util
 
 __Les pages de la plateforme qui expliquent l'idée et le fonctionnement pour une meilleure compréhension de la part des utilisateurs__
 
-    * Page d'accueil
-    * Page à propos
-    * Éventuellement page d'informations détaillées
+* Page d'accueil
+* Page à propos
+* Éventuellement page d'informations détaillées
 
 **Système d'authentification**
 
@@ -20,17 +20,17 @@ __Pour l'enregistrement, connexion des utilisateurs. Peut se faire de façon sta
 
 __Permet les opérations du CRUD pour les entités utilisées dans le cadre de l'application.__
 
-    * CRUD entité lieu (Place) 
-    * CRUD entité événement (Event)
-    * CRUD entité point d'intérêt (Point Of Interest)
-    * CRUD entité page (Page)
+* CRUD entité lieu (Place) 
+* CRUD entité événement (Event)
+* CRUD entité point d'intérêt (Point Of Interest)
+* CRUD entité page (Page)
 
 **Création des templates**
 
-    * Template des lieux
-    * Template des événements
-    * Template des points d'intérêt
-    * Template des pages
+* Template des lieux
+* Template des événements
+* Template des points d'intérêt
+* Template des pages
 
 **Dashboard d'administration**
 
