@@ -9,7 +9,7 @@ Représente un point d'intérêt. Peut-être un lieu ou objet auquel on souhaite
 | description | varchar(140) | La description courte du point d'intérêt |
 | image | image  | Image de description |
 | pages | relation(Page) | Les pages assignées |
-| type | relation(Type) | Le type de point d'intérêt |
+| category | relation(Type) | Le type de point d'intérêt |
 | position | geoposition | La position / endroit où se trouve le poi |
 | active | boolean | Défini si oui ou non le point d'intérêt est disponible |
 | tags | tags | Les tags associés pour le filtrage / recherche |
@@ -39,3 +39,4 @@ Les deux catégories de base sont
 | ------------- |-------------| -----|
 | name | varchar(50)  | Le nom de la page |
 | content | text | Le contenu de la page |
+| active | boolean | Page is active or not |
