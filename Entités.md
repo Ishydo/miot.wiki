@@ -15,7 +15,7 @@ Représente un point d'intérêt. Peut-être un lieu ou objet auquel on souhaite
 | tags | tags | Les tags associés pour le filtrage / recherche |
 
 
-## Type
+## Category
 
 Les types de point d'intérêt. Ceux-ci sont fixes et il n'y en a que deux pour le moment.
 
@@ -24,8 +24,9 @@ Les types de point d'intérêt. Ceux-ci sont fixes et il n'y en a que deux pour 
 | name | varchar(50)  | Le nom du point d'intérêt |
 | description | varchar(140) | La description courte du point d'intérêt |
 | icon | image | L'icône représentative du point d'intérêt |
+| parent | relation(category) | Y'a-t-il une catégorie parente |
 
-Les deux types de base sont
+Les deux catégories de base sont
 
  * Lieu
  * Objet
