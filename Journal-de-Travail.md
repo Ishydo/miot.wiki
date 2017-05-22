@@ -1,3 +1,14 @@
+## 22.05.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 08:00-11:30 | Rédaction d'un squelette de rapport, mise au propre du choix des technologies, réflexion sur les modèles de base de données, création des use case d'un créateur et d'un utilisateur.  | - |
+
+Before exam period after here
+
+---------
+
+
 ## 09.03.2017
 
 | Time        | Task          | Comment  |
@@ -9,5 +20,8 @@
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
 | 08:00-10:30 | Création du git, début de la phase de conception et d'analyse, lectures à propos de l'IoT, brainstorming.| - |
+
+---------
+
 
 
