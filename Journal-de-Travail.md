@@ -1,3 +1,26 @@
+## 30.05.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 08:00-12:30 |  | - |
+| 13:30-16:00 |  | - |
+
+--------
+
+## 29.05.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 08:00-12:30 | Passage du projet et des champs de positon à postgis. Ajout du django-map-widget pour le champ de choix de position. Création d'une fixture pour les templates et création des templates de base pour les vues statiques, points d'intérêt et page. | - |
+| 13:30-16:00 | Création d'un modèle de profile pour étendre l'utilisateur pour faciliter la récupération des données liées. Retouches sur les modèles. Configuration de allauth pour les opérations d'authentification des utilisateurs.  | **Appris**: Avec le dossier template dans l'app, il faut ajouter une ligne dans le DIR de TEMPLATE dans les settings avec le chemin. |
+
+Liens utiles : 
+
+* http://www.sarahhagstrom.com/2013/09/the-missing-django-allauth-tutorial/
+* https://github.com/pennersr/django-allauth/tree/master/allauth/templates/account
+
+-------
+
 ## 23.05.2017
 
 | Time        | Task          | Comment  |
