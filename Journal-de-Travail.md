@@ -1,3 +1,13 @@
+## 23.05.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 08:00-12:30 | Mise au propre des schémas d'utilisation et ajout du schéma général de concept. Mise en place du système de base et environnement de développement. Création d'une première version des modèles. | - |
+| 13:30-16:00 | Création d'un seed des catégories selon les catégories de lieux listées par Google. Premiers essais d'ajouts d'entités.  | **Appris :** Attention aux dumpdatatas après une nouvelle migration! Il faut ajouter localhost aux _sites_ lorsqu'on utilise allauth. |
+
+
+---------
+
 ## 22.05.2017
 
 | Time        | Task          | Comment  |
