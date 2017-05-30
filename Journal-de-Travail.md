@@ -1,9 +1,18 @@
-## 30.05.2017
+## 31.05.2017
 
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
 | 08:00-12:30 |  | - |
 | 13:30-16:00 |  | - |
+
+-----------
+
+## 30.05.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 08:00-12:30 | Création des formulaires basiques (sans confort) pour l'ajout d'un point d'intérêt et pour une nouvelle page. Utilisation du système de redirection en cas de succès et du framework messages de Django pour les retours utilisateurs. Utilisation de _LoginRequiredMixin_ pour limiter l'accès aux vues réservées aux utilisateurs inscrits. Ajout de la possibilité de suppression de la part de l'utilisateur (avec confirmation) pour les poi et pages.  | **Appris** : Les formulaires complexes avec champs spécifiques peuvent avoir besoin de ```{{form.media}}``` pour fonctionner correctement. |
+| 13:30-17:00 | Rassemblement des données de récpapitulation sur la vue du dashboard et mise en page de celui-ci pour une meilleure compréhension visuelle et permettre de continuer plus facilement l'ajout de fonctionnalités.  | - |
 
 --------
 
