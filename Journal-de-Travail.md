@@ -5,6 +5,28 @@
 | 08:00-12:30 |  | - |
 | 13:30-16:00 |  | - |
 
+----------
+
+## 31.05.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 08:00-12:30 | Mise en page correcte du formulaire d'ajout d'un point d'intérêt avec le dashboard d'administration comme template de base. Pour une meilleure gestion des assets et des plugins, je m'informe sur npm et webpack. Il est possible des les utiliser facilement dans django grâce au package django-webpack-loader.  | **Appris** : À quoi servent et comment s'utilisent les outils npm et webpack. |
+| 13:30-16:30 | Mise en place de webpack et npm dans le projet existant. Consiste à rassembler les assets dans un dossier et configurer webpack pour qu'il en fasse un fichier unique (pour le JS et CSS).  | **Appris** : Inclusion de webpack dans un projet django. |
+| 18:00-20:00 | Mise en place et configuration de travis pour permettre les tests unitaires. | **Appris** : travis parfaitement compatible avec un projet django quand la configuration est bien faite. |
+
+**Nouveaux outils utilisés**
+
+* npm : https://www.npmjs.com/
+* webpack : http://webpack.github.io/docs/
+* travis : https://travis-ci.com/
+
+**Problèmes rencontrés**
+
+* [Permission denied for django to create test database](https://stackoverflow.com/questions/14186055/django-test-app-error-got-an-error-creating-the-test-database-permission-deni)
+* [Django cannot create extension postgis without superuser](https://stackoverflow.com/questions/16527806/cannot-create-extension-without-superuser-role)
+* Le nom de l'extension dans INSTALLED_APPS est django_webpack et non django-webpack !
+
 -----------
 
 ## 30.05.2017
@@ -21,7 +43,7 @@
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
 | 08:00-12:30 | Passage du projet et des champs de positon à postgis. Ajout du django-map-widget pour le champ de choix de position. Création d'une fixture pour les templates et création des templates de base pour les vues statiques, points d'intérêt et page. | - |
-| 13:30-16:00 | Création d'un modèle de profile pour étendre l'utilisateur pour faciliter la récupération des données liées. Retouches sur les modèles. Configuration de allauth pour les opérations d'authentification des utilisateurs.  | **Appris**: Avec le dossier template dans l'app, il faut ajouter une ligne dans le DIR de TEMPLATE dans les settings avec le chemin. |
+| 13:30-16:30 | Création d'un modèle de profile pour étendre l'utilisateur pour faciliter la récupération des données liées. Retouches sur les modèles. Configuration de allauth pour les opérations d'authentification des utilisateurs.  | **Appris**: Avec le dossier template dans l'app, il faut ajouter une ligne dans le DIR de TEMPLATE dans les settings avec le chemin. |
 
 Liens utiles : 
 
@@ -35,7 +57,7 @@ Liens utiles :
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
 | 08:00-12:30 | Mise au propre des schémas d'utilisation et ajout du schéma général de concept. Mise en place du système de base et environnement de développement. Création d'une première version des modèles. | - |
-| 13:30-16:00 | Création d'un seed des catégories selon les catégories de lieux listées par Google. Premiers essais d'ajouts d'entités. Développement d'un script personnalisé générant le JSON approprié.  | **Appris :** Attention aux dumpdatatas après une nouvelle migration! Il faut ajouter localhost aux _sites_ lorsqu'on utilise allauth. |
+| 13:30-16:30 | Création d'un seed des catégories selon les catégories de lieux listées par Google. Premiers essais d'ajouts d'entités. Développement d'un script personnalisé générant le JSON approprié.  | **Appris :** Attention aux dumpdatatas après une nouvelle migration! Il faut ajouter localhost aux _sites_ lorsqu'on utilise allauth. |
 
 
 ---------
