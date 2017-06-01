@@ -5,6 +5,11 @@
 | 08:00-12:30 |  | - |
 | 13:30-16:00 |  | - |
 
+**Liens utiles**
+
+* [Compose and Django](https://docs.docker.com/compose/django/)
+* https://hub.docker.com/r/mdillon/postgis/
+
 ----------
 
 ## 31.05.2017
@@ -26,6 +31,10 @@
 * [Permission denied for django to create test database](https://stackoverflow.com/questions/14186055/django-test-app-error-got-an-error-creating-the-test-database-permission-deni)
 * [Django cannot create extension postgis without superuser](https://stackoverflow.com/questions/16527806/cannot-create-extension-without-superuser-role)
 * Le nom de l'extension dans INSTALLED_APPS est django_webpack et non django-webpack !
+
+**Liens utiles**
+
+* [Django tests best practices](https://realpython.com/blog/python/testing-in-django-part-1-best-practices-and-examples/)
 
 -----------
 
