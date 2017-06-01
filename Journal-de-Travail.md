@@ -47,6 +47,7 @@
 
 Liens utiles : 
 
+* http://www.paulshapley.com/2016/04/how-to-install-postgresql-95-and.html
 * http://www.sarahhagstrom.com/2013/09/the-missing-django-allauth-tutorial/
 * https://github.com/pennersr/django-allauth/tree/master/allauth/templates/account
 
