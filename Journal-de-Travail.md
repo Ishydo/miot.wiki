@@ -2,13 +2,17 @@
 
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
-| 08:00-12:30 |  | - |
-| 13:30-16:00 |  | - |
+| 08:00-12:30 | Apprentissage et mise en place d'un docker de base pour permettre le déploiement facilité de l'application. Configuration effectuée et testée avec une image postgis et un script effectuant les migrations django automatiquement.  | **Appris** : les bases de docker & docker-compose |
+| 13:30-16:00 | Retouche du formulaire d'ajout d'un point d'intérêt. Reconfiguration de webpack. | - |
 
 **Liens utiles**
 
 * [Compose and Django](https://docs.docker.com/compose/django/)
 * https://hub.docker.com/r/mdillon/postgis/
+
+**Problèmes rencontrés**
+
+* jQuery non reconnnu par certains médias de templates comme les formulaires. Il a fallu l'exposer avec [expose-loader de npm](https://github.com/webpack-contrib/expose-loader)
 
 ----------
 
