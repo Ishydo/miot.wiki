@@ -3,7 +3,7 @@
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
 | 08:00-12:30 | Apprentissage et mise en place d'un docker de base pour permettre le déploiement facilité de l'application. Configuration effectuée et testée avec une image postgis et un script effectuant les migrations django automatiquement.  | **Appris** : les bases de docker & docker-compose |
-| 13:30-16:00 | Retouche du formulaire d'ajout d'un point d'intérêt. Reconfiguration de webpack. | - |
+| 13:30-16:00 | Retouche du formulaire d'ajout d'un point d'intérêt. Reconfiguration de webpack. Configuration des comptes sociaux pour la connexion via Twitter, Facebbok, Google & Twitter. | - |
 
 **Liens utiles**
 
