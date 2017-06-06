@@ -1,3 +1,11 @@
+## 05.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 18:00-20:30 | Ajustements sur l'affichage des poits d'intérêts sur la map du dashboard.  | - |
+
+---------
+
 ## 31.05.2017
 
 | Time        | Task          | Comment  |
