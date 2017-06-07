@@ -2,6 +2,15 @@
 
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
+| 8:00-12:30 | Mise en page de pages statiques comme la page d'accueil pour donner des infos de base sur le concept et le but de la plateforme.  | - |
+| 13:30-17:00 | Ajout de la possibilité de trier l'ordre des pages d'un point d'intérêt à l'aide du plugin Sortable javascript. | - |
+
+-----
+
+## 05.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
 | 18:00-20:30 | Ajustements sur l'affichage des poits d'intérêts sur la map du dashboard.  | - |
 
 ---------
