@@ -137,5 +137,7 @@ Before exam period after here
 
 ---------
 
+**Les jours manquants sont sur papiers et doivent encore être retranscrits.**
+
 
 
