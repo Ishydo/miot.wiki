@@ -1,4 +1,13 @@
-## 05.06.2017
+## 07.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-12:30 | Pages de gestion des pages et points d'intérêt pour un utilisateur (listes). Ajout du champ de catégorie pour les points d'intérêt pour permettre un meilleur filtrage.  | - |
+| 13:30-17:00 | Ajout du système fonctionnel de templates pour les pages.  | - |
+
+-------
+
+## 06.06.2017
 
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
