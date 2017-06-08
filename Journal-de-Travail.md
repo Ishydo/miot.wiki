@@ -1,3 +1,12 @@
+## 08.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-12:30 | Découpage et organisation des assets javascript et CSS dans des fichiers séparés via webpack pour une optimisation de l'affichage des pages du projet.  | - |
+| 13:30-17:00 | Collecte d'informations sur la possibilité d'intéragir avec les beacons directement vis l'interface web. Quelques liens ont été trouvés et seront approfondis pour tenter de mettre en place un prototype. Mise en page de la page d'accueil pour terminer la journée.  | - |
+
+-------
+
 ## 07.06.2017
 
 | Time        | Task          | Comment  |
