@@ -1,9 +1,25 @@
+## 09.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-12:30 | Mise en page de la page par défaut de recherche appelée "Discover" avec liste sous forme de cartes pour les poi les plus visités, les poi les plus proches ainsi que d'autres poi au hasard et une liste de tags utilisés.  | - |
+| 13:30-17:00 | Correction du bug de l'URL de la page par défaut d'un poi sur la page de détails de ce dernier. Recherche sur la détection des beacons et API. | - |
+
+**Quelques liens trouvés**
+
+* https://developers.google.com/web/updates/2015/07/interact-with-ble-devices-on-the-web
+* https://github.com/WebBluetoothCG/web-bluetooth/tree/gh-pages
+* https://community.estimote.com/hc/en-us/articles/204233183-Is-there-a-RESTful-API-for-Estimote-Cloud-
+* https://developers.google.com/api-client-library/python/apis/proximitybeacon/v1beta1
+
+-----------------------------------------------------
+
 ## 08.06.2017
 
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
 | 8:00-12:30 | Découpage et organisation des assets javascript et CSS dans des fichiers séparés via webpack pour une optimisation de l'affichage des pages du projet.  | - |
-| 13:30-17:00 | Collecte d'informations sur la possibilité d'intéragir avec les beacons directement vis l'interface web. Quelques liens ont été trouvés et seront approfondis pour tenter de mettre en place un prototype. Mise en page de la page d'accueil pour terminer la journée.  | - |
+| 13:30-17:00 | Collecte d'informations sur la possibilité d'intéragir avec les beacons directement via l'interface web. Quelques liens ont été trouvés et seront approfondis pour tenter de mettre en place un prototype. Mise en page de la page d'accueil pour terminer la journée.  | - |
 
 -------
 
