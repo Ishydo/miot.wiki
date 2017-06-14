@@ -1,9 +1,20 @@
+## 14.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-12:30 | Récupération des points d'intérêts sur la page de découverte en fonction de leur distance à l'utilisateur actif.  | - |
+| 13:30-15:00 | - | - |
+
+--------------------
+
 ## 13.06.2017
 
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
-| 8:00-12:30 |  | - |
+| 8:00-12:30 | Refactorisation du code de certaines templates, suppression des div inutiles et des espaces. Amélioration de la mise en page.  | - |
 | 13:30-15:00 | Ajout d'un footer à la template de base. Début de l'ajout de la récupération des points d'intérêts en fonction de la position de l'utilisateur. | - |
+
+-----------------
 
 ## 12.06.2017
 
