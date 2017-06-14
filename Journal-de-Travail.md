@@ -3,7 +3,7 @@
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
 | 8:00-12:30 | Récupération des points d'intérêts sur la page de découverte en fonction de leur distance à l'utilisateur actif.  | - |
-| 13:30-15:00 | - | - |
+| 13:30-15:00 | Mise en place d'un système de clusters automatisé de markers sur google map. | - |
 
 --------------------
 
