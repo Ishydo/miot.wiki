@@ -1,3 +1,19 @@
+## 13.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-12:30 |  | - |
+| 13:30-15:00 | Ajout d'un footer à la template de base. Début de l'ajout de la récupération des points d'intérêts en fonction de la position de l'utilisateur. | - |
+
+## 12.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-12:30 | Finition du layout de la page discover. Mise en page des templates d'inscription et de connexion avec des boutons de connexion vers les réseaux sociaux personnalisés.  | - |
+| 13:30-15:00 | Ajout d'un footer à la template de base. Début de l'ajout de la récupération des points d'intérêts en fonction de la position de l'utilisateur. | - |
+
+-------
+
 ## 09.06.2017
 
 | Time        | Task          | Comment  |
