@@ -1,3 +1,19 @@
+## 16.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-12:30 | Mise en place de la fonctionnalité de recherche de base (mots clés en fonction du nom du poi et des tags).  | - |
+
+--------------------
+
+## 15.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 13:30-15:00 | Début de la mise en page de la fonctionnalité de recherche avec refactoriation du code pour n'utiliser qu'une seule vue et template sur /discover. | - |
+
+--------------------
+
 ## 14.06.2017
 
 | Time        | Task          | Comment  |
