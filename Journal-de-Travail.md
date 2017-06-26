@@ -1,3 +1,15 @@
+## 23.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-16:00 | Administration: rédaction du rapport, ajout des chapitres d'introduction et éléments d'informations par rapport à certains éléments de réalisation (utilisation des beacons). | - |
+
+## 22.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-16:00 | Administration: Avancée dans le rapport, squelette, titres et premières informations à propos des technologies.  | - |
+
 ## 16.06.2017
 
 | Time        | Task          | Comment  |
