@@ -2,6 +2,15 @@
 
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
+| 8:00-12:00 | Correction du bug lorsqu'aucun beacon n'est récupéré. Recherche et lutte avec un plugin comme bootstrap tour pour expliquer l'interface aux utilisateurs. Finalement opté pour un modal avec quelques infos et boutons. | - |
+| 13:00-16:00 | Améliorations mineures sur l'interface d'administration. | - |
+
+--------
+
+## 23.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
 | 8:00-16:00 | Administration: rédaction du rapport, ajout des chapitres d'introduction et éléments d'informations par rapport à certains éléments de réalisation (utilisation des beacons). | - |
 
 ## 22.06.2017
