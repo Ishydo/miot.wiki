@@ -3,7 +3,7 @@
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
 | 8:00-12:00 | Correction du bug lorsqu'aucun beacon n'est récupéré. Recherche et lutte avec un plugin comme bootstrap tour pour expliquer l'interface aux utilisateurs. Finalement opté pour un modal avec quelques infos et boutons. | - |
-| 13:00-16:00 | Améliorations mineures sur l'interface d'administration. | - |
+| 13:00-16:00 | Améliorations mineures sur l'interface d'administration. Correction de bug de modification de profil, ajout de page de gestion es beacons (seule).| - |
 
 --------
 
