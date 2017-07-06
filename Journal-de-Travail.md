@@ -28,22 +28,13 @@
 | ------------- |-------------| -----|
 | 8:00-16:00 | Retravail de la gestion de récupération des beacons et correction de l'issue #5 (erreur lors de la sauvegarde). | Les deux issues précédemment ouvertes (#4 et #5) sont maintenant fermées et corrigées. |
 
-## 27.06.2017
-
-| Time        | Task          | Comment  |
-| ------------- |-------------| -----|
-| 8:00-16:00 | Correction de l'issue #4 en testant l'existence de beacons à l'affichage. Ajout de cases interactives en cas de listes vides sur le dashboard (premières utilisations). Ajout de page de statistiques vides. | - |
-
-**Bugs et problèmes**
-
-* Erreur sur le dashboard lorsqu'aucun beacon n'est récupéré (Issue #4)
-* Erreur de name (success message) sur l'update des identifiants d'application estimote (Issue #5)
+---------
 
 ## 27.06.2017
 
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
-| 8:00-16:00 | Correction mineures sur les templates. Footer sur le dashboard. Nettoyage du code est des fichiers inutiles (discover.html), ajout de la page de recherche sous forme de map interactive. Ajout des clusters de markers lorsque plusieurs se superposent sur la carte suivant le zoom.  | - |
+| 8:00-16:00 | Correction mineures sur les templates. Footer sur le dashboard. Nettoyage du code est des fichiers inutiles (discover.html), ajout de la page de recherche sous forme de map interactive. Ajout des clusters de markers lorsque plusieurs se superposent sur la carte suivant le zoom. Correction de l'issue #4 en testant l'existence de beacons à l'affichage. Ajout de cases interactives en cas de listes vides sur le dashboard (premières utilisations). Ajout de page de statistiques vides.  | - |
 
 **Bugs et problèmes**
 
