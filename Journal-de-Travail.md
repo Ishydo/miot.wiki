@@ -1,4 +1,58 @@
-## 23.06.2017
+## 4.07.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-16:00 | Avancée dans le rapport. Rédaction du journal de travail qui n'était pas à jour. Création d'une page d'aide / à propos avec des informations détaillées sur le concept et comment l'utiliser.  | - |
+
+## 3.07.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-16:00 | Ajout du bouton de logout sur le dashboard, ajout du lien de passage de map mode sur la page de découverte.   | - |
+
+## 30.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-16:00 | Suppression du plugin de tag sur l'input concerné de l'ajout d'un point d'intérêt. Avancée dans le rapport, description des technologies utilisées et état de l'art. Déploiement d'une version fonctionnelle basique de l'application. Placement d'un beacon dans l'atelier diffusant un lien d'informations à propos des projets de bachelor. | - |
+
+## 29.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-16:00 | Ajout d'éléments au dashboard, retravail du style et des éléments visuels pour une meilleure homogénéité. | Le dashboard est gentiment utilisable et intuitif pour un grand public. |
+
+## 28.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-16:00 | Retravail de la gestion de récupération des beacons et correction de l'issue #5 (erreur lors de la sauvegarde). | Les deux issues précédemment ouvertes (#4 et #5) sont maintenant fermées et corrigées. |
+
+## 27.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-16:00 | Correction de l'issue #4 en testant l'existence de beacons à l'affichage. Ajout de cases interactives en cas de listes vides sur le dashboard (premières utilisations). Ajout de page de statistiques vides. | - |
+
+**Bugs et problèmes**
+
+* Erreur sur le dashboard lorsqu'aucun beacon n'est récupéré (Issue #4)
+* Erreur de name (success message) sur l'update des identifiants d'application estimote (Issue #5)
+
+## 27.06.2017
+
+| Time        | Task          | Comment  |
+| ------------- |-------------| -----|
+| 8:00-16:00 | Correction mineures sur les templates. Footer sur le dashboard. Nettoyage du code est des fichiers inutiles (discover.html), ajout de la page de recherche sous forme de map interactive. Ajout des clusters de markers lorsque plusieurs se superposent sur la carte suivant le zoom.  | - |
+
+**Bugs et problèmes**
+
+* Erreur sur le dashboard lorsqu'aucun beacon n'est récupéré (Issue #4)
+* Erreur de name (success message) sur l'update des identifiants d'application estimote
+
+------------
+
+## 26.06.2017
 
 | Time        | Task          | Comment  |
 | ------------- |-------------| -----|
