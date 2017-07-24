@@ -1,3 +1,7 @@
+## 5.07.2017 au 28.07.2017
+
+Finalisation des documents et du projet. Rédaction du rapport et création des archives de rendu final.
+
 ## 4.07.2017
 
 | Time        | Task          | Comment  |
