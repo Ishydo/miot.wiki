@@ -1,3 +1,5 @@
+**Note** : Les heures de travail fournies ne figurent pas toutes dans ce document.
+
 ## 5.07.2017 au 28.07.2017
 
 Finalisation des documents et du projet. Rédaction du rapport et création des archives de rendu final.
